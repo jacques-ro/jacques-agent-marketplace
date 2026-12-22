@@ -1,0 +1,39 @@
+{
+  "name": "jacques-agent-marketplace",
+  "description": "Jacques' agent skills, grouped by domain.",
+  "owner": {
+    "name": "Jacques"
+  },
+  "plugins": [
+    {
+      "name": "architecture",
+      "source": "./plugins/architecture",
+      "description": "Software architecture: arc42 documentation and backend structure."
+    },
+    {
+      "name": "documentation",
+      "source": "./plugins/documentation",
+      "description": "Writing and reviewing technical documentation."
+    },
+    {
+      "name": "frontend",
+      "source": "./plugins/frontend",
+      "description": "Visual design guidance for user interfaces."
+    },
+    {
+      "name": "testing",
+      "source": "./plugins/testing",
+      "description": "Browser automation and Playwright testing."
+    },
+    {
+      "name": "devops",
+      "source": "./plugins/devops",
+      "description": "CI/CD operations with the TeamCity CLI."
+    },
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "Development workflow: cleanup, semantic review, issue to draft PR."
+    }
+  ]
+}

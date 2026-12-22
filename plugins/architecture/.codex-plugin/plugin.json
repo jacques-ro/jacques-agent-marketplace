@@ -1,0 +1,9 @@
+{
+  "name": "architecture",
+  "version": "0.1.0",
+  "description": "Software architecture: arc42 documentation and backend structure.",
+  "author": {
+    "name": "Jacques"
+  },
+  "skills": "./skills/"
+}

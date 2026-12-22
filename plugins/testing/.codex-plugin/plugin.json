@@ -1,0 +1,9 @@
+{
+  "name": "testing",
+  "version": "0.1.0",
+  "description": "Browser automation and Playwright testing.",
+  "author": {
+    "name": "Jacques"
+  },
+  "skills": "./skills/"
+}

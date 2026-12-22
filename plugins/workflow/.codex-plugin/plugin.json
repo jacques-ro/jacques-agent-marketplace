@@ -1,0 +1,9 @@
+{
+  "name": "workflow",
+  "version": "0.1.0",
+  "description": "Development workflow: cleanup, semantic review, issue to draft PR.",
+  "author": {
+    "name": "Jacques"
+  },
+  "skills": "./skills/"
+}
